@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Family Memories</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+    <!-- Dark Mode Button -->
+    <button id="themeBtn">🌙</button>
+
+    <div class="container">
+
+        <!-- Header -->
+        <h1>👨‍👩‍👧‍👦 My Family Memories</h1>
+
+        <p class="subtitle">
+            A beautiful collection of special family moments
+        </p>
+
+        <div class="family-card">
+            ❤️ Family is where life begins and love never ends.
+        </div>
+
+        <!-- Carousel -->
+        <div class="carousel">
+
+            <button class="nav prev">❮</button>
+
+            <img
+                id="carouselImage"
+                src="didi.jpeg"
+                alt="Family Photo">
+
+            <button class="nav next">❯</button>
+
+        </div>
+
+        <!-- Counter -->
+        <div class="counter">
+            <span id="current">1</span> /
+            <span id="total">5</span>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <!-- Dots -->
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <!-- Family Member Info -->
+        <div class="member-info">
+            <h2 id="memberName">Didi</h2>
+            <p id="memberAge">Age: 25 Years</p>
+        </div>
+
+        <!-- Thumbnails -->
+        <div class="thumbnails">
+
+            <img class="thumb active-thumb"
+                src="didi.jpeg"
+                alt="Didi">
+
+            <img class="thumb"
+                src="Mummy.jpeg"
+                alt="Mummy">
+
+            <img class="thumb"
+                src="papa.jpeg"
+                alt="Papa">
+
+            <img class="thumb"
+                src="shubham.jpeg"
+                alt="Shubham">
+
+            <img class="thumb"
+                src="family.jpeg"
+                alt="Family">
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button id="fullscreenBtn">
+                ⛶ Fullscreen
+            </button>
+
+            <button id="favoriteBtn">
+                ❤️ Favorite
+            </button>
+
+        </div>
+
+        <!-- Success Message -->
+        <p id="message"></p>
+
+        <!-- Age Calculator -->
+        <div class="age-card">
+
+            <h2>🎂 Age Calculator</h2>
+
+            <input
+                type="date"
+                id="dob">
+
+            <button id="calculateAge">
+                Calculate Age
+            </button>
+
+            <h3 id="ageResult">
+                Enter your Date of Birth
+            </h3>
+
+        </div>
+
+        <!-- Age Predictor API -->
+        <div class="age-card">
+
+            <h2>🤖 Age Predictor API</h2>
+
+            <p>
+                Enter any name and predict age using API
+            </p>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter Name">
+
+            <button id="predictAge">
+                Predict Age
+            </button>
+
+            <h3 id="apiResult">
+                Enter a name
+            </h3>
+
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            Built with HTML, CSS, JavaScript & API Integration
+        </footer>
+
+    </div>
+
+    <script src="script3.js"></script>
+
+</body>
+
+</html>
